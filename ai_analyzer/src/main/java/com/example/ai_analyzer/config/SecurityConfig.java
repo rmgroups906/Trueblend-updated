@@ -28,6 +28,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(authz -> authz
                         .requestMatchers("/api/auth/**").permitAll()
                         .requestMatchers("/api/analyze/**").authenticated()
+//                        .requestMatchers("/api/analyze/**").permitAll()
                         .anyRequest().authenticated()
                 )
                 .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
@@ -46,3 +47,5 @@ public class SecurityConfig {
         return authConfig.getAuthenticationManager();
     }
 }
+
+

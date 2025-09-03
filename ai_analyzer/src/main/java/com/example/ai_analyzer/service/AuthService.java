@@ -29,7 +29,6 @@ public class AuthService {
                 .email(request.getEmail())
                 .password(passwordEncoder.encode(request.getPassword()))
                 .build();
-
         userRepository.save(user);
 
         String token = jwtUtil.generateToken(user.getEmail());

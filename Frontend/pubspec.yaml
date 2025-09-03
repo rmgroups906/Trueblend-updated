@@ -10,7 +10,7 @@ dependencies:
     sdk: flutter
 
   # Camera for capturing images
-  camera: ^0.10.5+5
+  camera: ^0.11.2
 
   # Pick image from gallery or camera
   image_picker: ^1.0.7
@@ -19,7 +19,7 @@ dependencies:
   http: ^1.2.1
 
   # Ask runtime permissions
-  permission_handler: ^11.0.1
+  permission_handler: ^12.0.1
 
   # Handle paths for files
   path: ^1.9.0
@@ -29,7 +29,7 @@ dependencies:
 
   # Icons
   cupertino_icons: ^1.0.6
-  flutter_launcher_icons: ^0.13.1
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   
